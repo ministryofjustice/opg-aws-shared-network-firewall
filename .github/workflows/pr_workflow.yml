@@ -56,7 +56,7 @@ jobs:
           tflint_version: v${{ env.TFLINT_VERSION }}
 
       - name: Configure OIDC AWS credentials for Terraform
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: arn:aws:iam::631181914621:role/oidc-opg-shared-network-firewall-development
           role-session-name: opg-shared-network-firewall-github-actions-oidc-pr-build
@@ -105,7 +105,7 @@ jobs:
           terraform_wrapper: false
 
       - name: Configure OIDC AWS credentials for Terraform
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: arn:aws:iam::631181914621:role/oidc-opg-shared-network-firewall-development
           role-session-name: opg-shared-network-firewall-github-actions-oidc-pr-build
